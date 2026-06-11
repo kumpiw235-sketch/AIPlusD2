@@ -1,0 +1,9 @@
+streamlit
+holidays
+python-docx
+docxtpl
+pandas
+google-generativeai
+pillow
+bahttext
+openpyxl
